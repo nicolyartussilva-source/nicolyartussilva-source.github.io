@@ -1,35 +1,118 @@
 <html>
+<head>
+    <title>Honkai Star Rail 4.0</title>
     <style>
-        section{
-            width:100%;
-            height:100%;
-            background-color:lightblue;
-            display: flex;
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #1a1a2e, #16213e);
+            text-align: center;
+            color: white;
         }
-        #primeiro{
-            width:20%;
-            height:100%;
-            background-color:red;
+        .caixa {
+            background-color: rgba(255, 255, 255, 0.05);
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 15px;
+            width: 80%;
+            max-width: 900px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
         }
-         #segundo{
-            width:60%;
-            height:100%;
-            background-color:blue;
+        h1 { color: #a78bfa; }
+        h2 { color: #e9baff; }
+        p { font-size: 14px; }
+        button {
+            padding: 12px 20px;
+            border: none;
+            background: linear-gradient(to right, #6c63ff, #8b5cf6);
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
         }
-         #terceiro{
-            width:20%;
-            height:100%;
-            background-color:black;
-        }
+        button:hover { opacity: 0.8; }
+        img { width: 100%; border-radius: 10px; margin-top: 15px; }
     </style>
-    <body>
-    <header></header>
-    <h1>Receitas</h1>
-    <Section>
-        <div id="primeiro"></div>
-        <div id="segundo"></div>
-        <div id="terceiro"></div>
-    </Section>
-    <footer></footer>
-    </body>
+</head>
+<body>
+
+    <div id="inicio">
+       
+        <div class="caixa">
+            <h1>✨ Honkai Star Rail ✨</h1>
+            <h2>Versão 4.0</h2>
+           
+            <img src="https://image-proxy.bo3.gg/uploads/news/468508/title_image/webp-f81a20b6f691084e238644d30ace9ef7.webp.webp?w=1248&h=624" alt="Banner da Versão 4.0">
+           
+            <p>🎭 <b>Bem-vindos a Planarcadia!</b><br>
+            Deixe as memórias de Penacony para trás e mergulhe na Euforia. A Versão 4.0 traz um mundo de festivais, perigos surreais e a presença enigmática do Aeon Aha. O espetáculo vai começar!</p>
+           
+            <button onclick="mostrar()">Ver detalhes da versão</button>
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 40px;">
+            <div class="caixa" style="max-width: 400px; margin: 0;">
+                <h1>⭐ Eventos</h1>
+                <p>Presentes Festivos (Login de 7 dias)
+Cartas das Estrelas (Recompensas via correio)
+Espírito Companheiro Dourado (Seletor 5 Estrelas)
+Transmissão de Dados Cósmicos
+Corrida Cosmicon
+Noite Maravilhosa 2026 (Concerto)
+Fenda Plana (3x)</p>
+               
+            </div>
+            <div class="caixa" style="max-width: 400px; margin: 0;">
+                <h1>🚀 Novo Banner</h1>
+                <p>Loba Prateada Nv. 999 (5⭐)
+Evanescia (5⭐)
+Yao Guang (5⭐)
+Sparxie (4⭐)</p>
+               
+            </div>
+        </div>
+
+    </div>
+
+    <div id="detalhes" class="caixa" style="display:none;">
+        <h1>📌 Detalhes da Atualização</h1>
+       
+        <p><b>🌍 Novo Planeta: Planarcadia</b></p>
+        <p style="text-align: left; padding: 0 20px;">
+            🎭 <b>A Trama:</b> Você participará dos Jogos da Lua Fantasma, uma celebração caótica em honra ao Aeon Aha (A Euforia).<br><br>
+            🎨 <b>A Estética:</b> Um mundo vibrante que mistura festivais tradicionais com tecnologia surrealista.
+        </p>
+
+        <p><b>🎁 Recompensas de Aniversário</b></p>
+        <p style="text-align: left; padding: 0 20px;">
+            🎫 <b>Seletor 5 Estrelas:</b> Resgate qualquer personagem do banner padrão de graça.<br><br>
+            🌠 <b>Presente da Yao Guang:</b> Ganhe 20 Passes Especiais do Star Rail.
+        </p>
+
+        <p><b>📌 Eventos de Tempo Limitado</b></p>
+        <p style="text-align: left; padding: 0 20px;">
+            ✨ <b>Jogos da Lua Fantasma:</b> Ganhe Jades e materiais de ascensão.<br><br>
+            🃏 <b>Cosmicombate!:</b> Jogo de cartas estratégico.
+        </p>
+
+        <p><b>⚙️ Atualizações de Sistema</b></p>
+        <p style="text-align: left; padding: 0 20px;">
+            💎 <b>Otimização de Artefatos:</b> Sistema para "travar" sub-status.<br><br>
+            🌌 <b>Universo Simulado:</b> Adição do "Caminho da Euforia".
+        </p>
+
+        <button onclick="voltar()">⬅ Voltar</button>
+    </div>
+
+    <script>
+        function mostrar() {
+            document.getElementById("inicio").style.display = "none";
+            document.getElementById("detalhes").style.display = "block";
+        }
+
+        function voltar() {
+            document.getElementById("inicio").style.display = "block";
+            document.getElementById("detalhes").style.display = "none";
+        }
+    </script>
+</body>
 </html>
